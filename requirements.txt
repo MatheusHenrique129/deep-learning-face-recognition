@@ -1,0 +1,9 @@
+deepface==0.0.95
+matplotlib==3.8.0
+numpy==2.3.5
+opencv_contrib_python==4.10.0.84
+opencv_python==4.6.0.66
+rarfile==4.2
+scikit_learn==1.7.2
+seaborn==0.13.2
+tf_keras==2.20.1
