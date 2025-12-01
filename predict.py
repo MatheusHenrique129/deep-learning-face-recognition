@@ -11,7 +11,7 @@ warnings.filterwarnings('ignore')
 
 # Configurations
 IMG_SIZE = 128
-MODEL_PATH = 'best_face_recognition_model.keras'
+MODEL_PATH = 'models/best_face_recognition_model.keras'
 PREDICT_DIR = 'imgs/predict'
 OUTPUT_DIR = 'results'
 

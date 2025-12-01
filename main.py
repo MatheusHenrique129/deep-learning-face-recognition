@@ -251,7 +251,7 @@ def train_model(model, X_train, y_train, X_val, y_val):
     callbacks = [
         # Save best model based on VAL_LOSS (more stable)
         ModelCheckpoint(
-            'best_face_recognition_model.keras',
+            'models/best_face_recognition_model.keras',
             monitor='val_loss',
             save_best_only=True,
             mode='min',
@@ -432,8 +432,8 @@ def plot_training_history(history):
     plt.suptitle('Análise Completa do Treinamento - Detecção de Overfitting', 
                  fontsize=16, fontweight='bold', y=0.995)
     plt.tight_layout()
-    plt.savefig('training_history_detailed.png', dpi=300, bbox_inches='tight')
-    print("   Gráficos detalhados salvos em 'training_history_detailed.png'")
+    plt.savefig('reports/training_history_detailed.png', dpi=300, bbox_inches='tight')
+    print("   Gráficos detalhados salvos em 'reports/training_history_detailed.png'")
     plt.close()
 
 
@@ -664,8 +664,8 @@ def evaluate_model_detailed(model, X_train, y_train, X_val, y_val):
     ax2.set_xlabel('Predito')
     
     plt.tight_layout()
-    plt.savefig('confusion_matrix.png', dpi=300, bbox_inches='tight')
-    print("\n   Matrizes de confusão salvas em 'confusion_matrix.png'")
+    plt.savefig('reports/confusion_matrix.png', dpi=300, bbox_inches='tight')
+    print("\n   Matrizes de confusão salvas em 'reports/confusion_matrix.png'")
     plt.close()
     
     # Class performance analysis
@@ -725,7 +725,7 @@ def main():
     plot_training_history(history)
     
     # 7. Save final model
-    model.save('face_recognition_model_final.keras')
+    model.save('models/face_recognition_model_final.keras')
     print("\nModelo final salvo como 'face_recognition_model_final.keras'")
     
     # 8. Test with images from predict folder
